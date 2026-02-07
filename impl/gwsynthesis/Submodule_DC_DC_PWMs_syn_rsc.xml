@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" T_Register="140(0)" T_Alu="124(0)" T_Lut="74(0)">
+ <SubModule name="pll_inst"/>
+ <SubModule name="pwm_inst" Register="107" Alu="93" Lut="59" T_Register="107(107)" T_Alu="93(93)" T_Lut="59(59)"/>
+ <SubModule name="led_inst" Register="33" Alu="31" Lut="15" T_Register="33(33)" T_Alu="31(31)" T_Lut="15(15)"/>
+</Module>

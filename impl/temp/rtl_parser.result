@@ -1,0 +1,36 @@
+[
+ {
+  "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/Submodule_DC_DC_PWMs/src/top.v",
+  "InstLine" : 1,
+  "InstName" : "top",
+  "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/Submodule_DC_DC_PWMs/src/top.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/Submodule_DC_DC_PWMs/src/top.v",
+    "InstLine" : 16,
+    "InstName" : "pll_inst",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/Submodule_DC_DC_PWMs/src/gowin_rpll/gowin_rpll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_rPLL"
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/Submodule_DC_DC_PWMs/src/top.v",
+    "InstLine" : 21,
+    "InstName" : "pwm_inst",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/Submodule_DC_DC_PWMs/src/PWM.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "PWM"
+   },
+   {
+    "InstFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/Submodule_DC_DC_PWMs/src/top.v",
+    "InstLine" : 33,
+    "InstName" : "led_inst",
+    "ModuleFile" : "C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/Documents/Submodule_DC_DC_PWMs/src/LED.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "LED"
+   }
+  ]
+ }
+]
